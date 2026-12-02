@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/webwizardsusa/rich-editor-plus-embed/compare/v0.4.0...v0.4.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** allow Rich Editor Plus 0.7 ([#15](https://github.com/webwizardsusa/rich-editor-plus-embed/issues/15)) ([6c0d412](https://github.com/webwizardsusa/rich-editor-plus-embed/commit/6c0d41215e1e9ed6bdf63188573802519a6c9c79))
+
 ## [0.4.0](https://github.com/webwizardsusa/rich-editor-plus-embed/compare/v0.3.0...v0.4.0) (2026-11-17)
 
 
